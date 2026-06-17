@@ -1,0 +1,47 @@
+export const properties = [
+  {
+    id: "1",
+    title: "Departamento 2 ambientes",
+    location: "Palermo, CABA",
+    latitude: -34.5854,
+    longitude: -58.4253,
+    price: 550000,
+    type: "Departamento",
+    rooms: 2,
+    bathrooms: 1,
+    area: 45,
+    description:
+      "Hermoso departamento luminoso, ideal para parejas o personas que buscan vivir cerca de todo.",
+    image: null,
+  },
+  {
+    id: "2",
+    title: "Casa familiar con patio",
+    location: "Vaqueros, Salta",
+    latitude: -24.7356,
+    longitude: -65.4092,
+    price: 750000,
+    type: "Casa",
+    rooms: 4,
+    bathrooms: 2,
+    area: 140,
+    description:
+      "Casa amplia con patio, galería y espacios verdes. Perfecta para familia o alquiler temporal.",
+    image: null,
+  },
+  {
+    id: "3",
+    title: "Monoambiente céntrico",
+    location: "Salta Capital",
+    latitude: -24.7829,
+    longitude: -65.4117,
+    price: 320000,
+    type: "Departamento",
+    rooms: 1,
+    bathrooms: 1,
+    area: 28,
+    description:
+      "Monoambiente práctico y bien ubicado, con acceso rápido a transporte y comercios.",
+    image: null,
+  },
+];

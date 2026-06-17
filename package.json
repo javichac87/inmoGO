@@ -1,0 +1,39 @@
+{
+  "name": "inmogo-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web --port 8085 --clear",
+    "dev": "start-dev.bat"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "*",
+    "@react-navigation/native": "*",
+    "@react-navigation/native-stack": "*",
+    "@react-navigation/stack": "^7.10.0",
+    "expo": "*",
+    "expo-status-bar": "*",
+    "lucide-react-native": "*",
+    "react": "19.2.3",
+    "react-dom": "^19.2.3",
+    "react-native": "*",
+    "react-native-gesture-handler": "~2.31.1",
+    "react-native-maps": "1.27.2",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "*",
+    "react-native-svg": "15.15.4",
+    "react-native-web": "^0.21.2",
+    "react-native-webview": "13.16.1"
+  },
+  "devDependencies": {
+    "babel-preset-expo": "*",
+    "react-refresh": "^0.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
